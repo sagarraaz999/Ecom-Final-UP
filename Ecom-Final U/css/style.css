@@ -1,0 +1,29 @@
+/* navbar start */
+.navbar .nav-link{
+    color: white;
+    background: rgb(74, 129, 129);
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-bottom: 2px;
+    padding-left: 10px;
+    border-radius: 5px;
+    /* text-align: center; */
+}
+.navbar .nav-link.active{
+    color: white;
+    background: green;
+}
+.navbar .nav-link:hover{
+    background: green;
+}
+/* navbar end */
+.product-img{
+    overflow: hidden;
+}
+.product-img img{
+    transition: .5s;
+    cursor: pointer;
+}
+.product-img img:hover{
+    transform: scale(1.5);
+}
